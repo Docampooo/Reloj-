@@ -1,0 +1,8 @@
+C:\Users\Usuario\source\repos\DI\Reloj\Reloj\bin\Debug\Reloj.dll
+C:\Users\Usuario\source\repos\DI\Reloj\Reloj\bin\Debug\Reloj.pdb
+C:\Users\Usuario\source\repos\DI\Reloj\Reloj\obj\Debug\Reloj.csproj.AssemblyReference.cache
+C:\Users\Usuario\source\repos\DI\Reloj\Reloj\obj\Debug\Reloj.reloj.resources
+C:\Users\Usuario\source\repos\DI\Reloj\Reloj\obj\Debug\Reloj.csproj.GenerateResource.cache
+C:\Users\Usuario\source\repos\DI\Reloj\Reloj\obj\Debug\Reloj.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\DI\Reloj\Reloj\obj\Debug\Reloj.dll
+C:\Users\Usuario\source\repos\DI\Reloj\Reloj\obj\Debug\Reloj.pdb

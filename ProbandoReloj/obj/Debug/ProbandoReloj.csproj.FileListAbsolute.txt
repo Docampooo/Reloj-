@@ -1,0 +1,9 @@
+C:\Users\Usuario\source\repos\DI\Reloj\ProbandoReloj\bin\Debug\ProbandoReloj.exe.config
+C:\Users\Usuario\source\repos\DI\Reloj\ProbandoReloj\bin\Debug\ProbandoReloj.exe
+C:\Users\Usuario\source\repos\DI\Reloj\ProbandoReloj\bin\Debug\ProbandoReloj.pdb
+C:\Users\Usuario\source\repos\DI\Reloj\ProbandoReloj\obj\Debug\ProbandoReloj.csproj.AssemblyReference.cache
+C:\Users\Usuario\source\repos\DI\Reloj\ProbandoReloj\obj\Debug\ProbandoReloj.Properties.Resources.resources
+C:\Users\Usuario\source\repos\DI\Reloj\ProbandoReloj\obj\Debug\ProbandoReloj.csproj.GenerateResource.cache
+C:\Users\Usuario\source\repos\DI\Reloj\ProbandoReloj\obj\Debug\ProbandoReloj.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\DI\Reloj\ProbandoReloj\obj\Debug\ProbandoReloj.exe
+C:\Users\Usuario\source\repos\DI\Reloj\ProbandoReloj\obj\Debug\ProbandoReloj.pdb
